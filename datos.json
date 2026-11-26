@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "antojitos-criollos",
+    "src": "antojitos criollos Catherine.pdf",
+    "titulo": "Antojitos Criollos",
+    "estudiante": "Catherine Sánchez",
+    "rubro": "Gastronomía",
+    "bajada": "Arepas, tequeños y recetas tradicionales de Venezuela.",
+    "ratio": 1.778
+  },
+  {
+    "slug": "cesar-ilusiones-3d",
+    "src": "CESAR.pdf",
+    "titulo": "César Ilusiones 3D",
+    "estudiante": "César",
+    "rubro": "Servicios",
+    "bajada": "Impresión 3D: piezas funcionales, prototipos y repuestos a medida.",
+    "ratio": 1.778
+  },
+  {
+    "slug": "bycynthia-digital",
+    "src": "CINTHIA.pdf",
+    "titulo": "bycynthia.digital",
+    "estudiante": "Cynthia Zupancich",
+    "rubro": "Marketing",
+    "bajada": "Marca personal de community manager, diseño y redacción persuasiva.",
+    "ratio": 1.778
+  },
+  {
+    "slug": "desafort",
+    "src": "Desafort (Darikson).pdf",
+    "titulo": "Desafort",
+    "estudiante": "Darikson Monasterio",
+    "rubro": "Accesorios",
+    "bajada": "Joyas para verte caro: identidad de marca y estrategia en redes.",
+    "ratio": 1.778
+  },
+  {
+    "slug": "rincon-del-abuelo",
+    "src": "KIARA.pdf",
+    "titulo": "El Rincón del Abuelo",
+    "estudiante": "Kiara",
+    "rubro": "Textiles",
+    "bajada": "Trapos de piso, rejillas y alfombras hechos a mano.",
+    "ratio": 1.415
+  },
+  {
+    "slug": "petparadise",
+    "src": "PetParadise (Thomás).pdf",
+    "titulo": "PetParadise",
+    "estudiante": "Tomás Somenzi",
+    "rubro": "Mascotas",
+    "bajada": "Pet shop de artículos para mascotas y consejos de cuidado.",
+    "ratio": 1.778
+  },
+  {
+    "slug": "alma-indumentaria",
+    "src": "Presentación Empresarial para Proyectos de Negocio Profesional (Vanina).pdf",
+    "titulo": "Alma Indumentaria",
+    "estudiante": "Vanina Cabrera Moray",
+    "rubro": "Indumentaria",
+    "bajada": "Seis años de local en Luján, ahora con estrategia digital integral.",
+    "ratio": 1.778
+  },
+  {
+    "slug": "eternas",
+    "src": "presentacion Fiamma.pdf",
+    "titulo": "Eternas",
+    "estudiante": "Fiamma Belén Gómez",
+    "rubro": "Estética",
+    "bajada": "Peluquería a domicilio y productos específicos para el cabello.",
+    "ratio": 1.778
+  },
+  {
+    "slug": "agrosimiente",
+    "src": "Presentación para Dispositivos Móviles Catálogo Florista Delicado Chic Blanco Verde (Jimena).pdf",
+    "titulo": "Agrosimiente",
+    "estudiante": "Jimena Monzón",
+    "rubro": "Huerta",
+    "bajada": "Insumos ecológicos, kits de huerta y talleres online.",
+    "ratio": 1.778
+  },
+  {
+    "slug": "sweet-treats",
+    "src": "Presentación Proyecto final  Sofía.pdf",
+    "titulo": "Sweet Treats",
+    "estudiante": "Sofía",
+    "rubro": "Gastronomía",
+    "bajada": "Repostería artesanal y personalizada para eventos.",
+    "ratio": 1.778
+  },
+  {
+    "slug": "digital-byval",
+    "src": "proyecto final Valentina.pdf",
+    "titulo": "Digital ByVal",
+    "estudiante": "Valentina Mazzoletti",
+    "rubro": "Marketing",
+    "bajada": "Community management, contenido y estrategias para emprendimientos.",
+    "ratio": 1.778
+  },
+  {
+    "slug": "yamila",
+    "src": "YAMILA.pdf",
+    "titulo": "Distribuidora de fiambres y quesos",
+    "estudiante": "Yamila",
+    "rubro": "Alimentos",
+    "bajada": "Venta mayorista de fiambres, quesos, congelados y encurtidos.",
+    "ratio": 1.778
+  }
+]

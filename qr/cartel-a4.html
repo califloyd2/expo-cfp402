@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Cartel A4 · Dos QR</title>
+<style>
+  @page { size: A4 portrait; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background: #fff; color: #16130f;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .hoja {
+    width: 210mm; height: 297mm;
+    display: flex; flex-direction: column;
+    background: #faf7f2;
+  }
+
+  /* banda institucional */
+  .banda {
+    background: linear-gradient(100deg, #c4007a 0%, #b7028e 32%, #2f7fb5 68%, #08a4b0 100%);
+    padding: 6mm 12mm;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .banda img { height: 13mm; width: auto; }
+  .banda__cfp {
+    color: #fff; font-size: 7pt; font-weight: 600;
+    letter-spacing: .18em; text-transform: uppercase; text-align: right;
+    line-height: 1.5; opacity: .95;
+  }
+
+  .cuerpo { flex: 1; padding: 11mm 12mm 0; display: flex; flex-direction: column; }
+
+  .lockup { display: flex; align-items: center; gap: 4mm; }
+  .lockup img { width: 17mm; height: auto; }
+  .l1 { margin: 0; font-size: 10pt; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+  .l2 { margin: .9mm 0 0; font-size: 6.8pt; letter-spacing: .14em; text-transform: uppercase; color: rgba(22,19,15,.45); }
+
+  h1 {
+    font-family: 'Instrument Serif', Georgia, serif; font-weight: 400;
+    font-size: 33pt; line-height: 1.02; letter-spacing: -.01em;
+    margin: 9mm 0 0; max-width: 175mm;
+  }
+  h1 em { font-style: italic; color: #a8451f; }
+  .baja { font-size: 10pt; color: rgba(22,19,15,.6); margin: 3.5mm 0 0; max-width: 155mm; line-height: 1.45; }
+
+  .qrs { display: flex; gap: 7mm; margin: 12mm 0 0; align-items: stretch; }
+  .qr-card {
+    flex: 1; background: #fff; border: .35mm solid rgba(22,19,15,.13);
+    border-radius: 3mm; padding: 9mm 6mm 8mm; text-align: center;
+    display: flex; flex-direction: column; align-items: center;
+  }
+  .qr-num {
+    margin: 0 0 3mm; font-size: 7.6pt; letter-spacing: .16em;
+    text-transform: uppercase; color: #a8451f; font-weight: 700;
+  }
+  .qr-card h2 {
+    font-family: 'Instrument Serif', Georgia, serif; font-weight: 400;
+    font-size: 23pt; line-height: 1.05; margin: 0 0 3mm; letter-spacing: -.01em;
+  }
+  .qr-txt { font-size: 9pt; color: rgba(22,19,15,.62); margin: 0 0 7mm; line-height: 1.4; max-width: 66mm; min-height: 12mm; }
+  .qr-img img { width: 71mm; height: 71mm; display: block; }
+  .qr-hint {
+    margin: 5mm 0 0; font-size: 6.8pt; letter-spacing: .18em;
+    text-transform: uppercase; color: rgba(22,19,15,.42); font-weight: 600;
+  }
+
+  .datos {
+    margin-top: auto; padding: 4mm 0;
+    border-top: .3mm solid rgba(22,19,15,.15);
+    display: flex; justify-content: center; gap: 7mm;
+    font-size: 8.6pt; color: rgba(22,19,15,.6);
+  }
+  .datos b { color: #16130f; font-weight: 600; }
+
+  .pie-a4 {
+    background: #08a4b0; color: #fff; padding: 4.5mm 12mm;
+    font-size: 6.6pt; letter-spacing: .06em; line-height: 1.5;
+  }
+  .pie-a4 p { margin: 0; }
+  .pie-a4 p + p { opacity: .85; }
+</style>
+</head>
+<body>
+<div class="hoja">
+  <div class="banda">
+    <img src="../logos/ba-blanco.svg" alt="Gobierno de la Provincia de Buenos Aires">
+    <div class="banda__cfp">Expo 2026<br>CFP N.º 402 · Luján</div>
+  </div>
+
+  <div class="cuerpo">
+    <div class="lockup">
+      <img src="../logo-cfp402-720.webp" alt="">
+      <div>
+        <p class="l1">Centro de Formación Profesional 402</p>
+        <p class="l2">Luján · Provincia de Buenos Aires</p>
+      </div>
+    </div>
+
+    <h1>Mirá lo que se produce<br><em>en el aula</em></h1>
+    <p class="baja">Doce emprendimientos reales y el curso que los hizo posibles.</p>
+
+    <div class="qrs">
+      <div class="qr-card">
+        <p class="qr-num">01 / Los trabajos</p>
+        <h2>Los 12 proyectos</h2>
+        <p class="qr-txt">Las producciones finales de la cursada, completas.</p>
+        <div class="qr-img"><img src="qr-trabajos.png" alt="QR a los proyectos"></div>
+        <p class="qr-hint">Escaneá con la cámara</p>
+      </div>
+      <div class="qr-card">
+        <p class="qr-num">02 / El curso</p>
+        <h2>Qué se aprende</h2>
+        <p class="qr-txt">Los contenidos y cómo inscribirte.</p>
+        <div class="qr-img"><img src="qr-curso.png" alt="QR al curso"></div>
+        <p class="qr-hint">Escaneá con la cámara</p>
+      </div>
+    </div>
+
+    <div class="datos">
+      <span><b>Gratuito</b> · con certificado</span>
+      <span><b>27 encuentros</b></span>
+      <span>Consultas <b>@cfp_402_lujan</b></span>
+    </div>
+  </div>
+
+  <div class="pie-a4">
+    <p>Dirección de Formación Profesional</p>
+    <p>Dirección Provincial de Educación Técnico Profesional</p>
+  </div>
+</div>
+</body>
+</html>

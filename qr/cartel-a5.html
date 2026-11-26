@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Cartel A5 · __ETIQUETA__</title>
+<style>
+  @page { size: A5 portrait; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background: #fff; color: #16130f;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .hoja {
+    width: 148mm; height: 210mm; display: flex; flex-direction: column;
+    background: #faf7f2;
+  }
+  .banda {
+    background: linear-gradient(100deg, #c4007a 0%, #b7028e 32%, #2f7fb5 68%, #08a4b0 100%);
+    padding: 4.5mm 10mm; display: flex; align-items: center; justify-content: space-between;
+  }
+  .banda img { height: 10mm; width: auto; }
+  .banda__der {
+    color: #fff; font-size: 6pt; font-weight: 600; letter-spacing: .18em;
+    text-transform: uppercase; text-align: right; line-height: 1.5;
+  }
+  .cuerpo { flex: 1; padding: 8mm 10mm 0; display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .lockup { display: flex; align-items: center; gap: 3.5mm; align-self: flex-start; }
+  .lockup img { width: 14mm; height: auto; }
+  .l1 { margin: 0; font-size: 8.2pt; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; text-align: left; }
+  .l2 { margin: .8mm 0 0; font-size: 5.8pt; letter-spacing: .14em; text-transform: uppercase; color: rgba(22,19,15,.45); text-align: left; }
+
+  .etiqueta {
+    margin: 9mm 0 0; font-size: 6.4pt; letter-spacing: .18em;
+    text-transform: uppercase; color: #a8451f; font-weight: 700;
+  }
+  h1 {
+    font-family: 'Instrument Serif', Georgia, serif; font-weight: 400;
+    font-size: 24pt; line-height: 1.03; letter-spacing: -.01em;
+    margin: 2.5mm 0 0; max-width: 112mm;
+  }
+  h1 em { font-style: italic; color: #a8451f; }
+  .baja { font-size: 8.4pt; color: rgba(22,19,15,.62); margin: 3mm 0 0; max-width: 104mm; line-height: 1.45; }
+
+  .qr-caja {
+    margin: 7mm 0 0; padding: 4mm; background: #fff;
+    border: .3mm solid rgba(22,19,15,.14); border-radius: 3mm;
+  }
+  .qr-caja img { width: 64mm; height: 64mm; display: block; }
+  .escanea {
+    margin: 4mm 0 0; font-size: 6.2pt; letter-spacing: .2em;
+    text-transform: uppercase; color: rgba(22,19,15,.45); font-weight: 600;
+  }
+  .datos {
+    margin-top: auto; width: 100%; border-top: .3mm solid rgba(22,19,15,.15);
+    padding: 4mm 0 3mm; font-size: 7pt; color: rgba(22,19,15,.6);
+    display: flex; justify-content: center; gap: 6mm; flex-wrap: wrap;
+  }
+  .datos b { color: #16130f; font-weight: 600; }
+  .pie-a5 {
+    background: #08a4b0; color: #fff; padding: 3.5mm 10mm;
+    font-size: 5.8pt; letter-spacing: .06em; line-height: 1.5;
+  }
+  .pie-a5 p { margin: 0; }
+  .pie-a5 p + p { opacity: .85; }
+</style>
+</head>
+<body>
+<div class="hoja">
+  <div class="banda">
+    <img src="../logos/ba-blanco.svg" alt="Gobierno de la Provincia de Buenos Aires">
+    <div class="banda__der">Expo 2026<br>CFP N.º 402 · Luján</div>
+  </div>
+
+  <div class="cuerpo">
+    <div class="lockup">
+      <img src="../logo-cfp402-720.webp" alt="">
+      <div>
+        <p class="l1">Centro de Formación Profesional 402</p>
+        <p class="l2">Luján · Provincia de Buenos Aires</p>
+      </div>
+    </div>
+
+    <p class="etiqueta">__ETIQUETA__</p>
+    <h1>__TITULO__</h1>
+    <p class="baja">__BAJA__</p>
+
+    <div class="qr-caja"><img src="__QR__" alt="Código QR"></div>
+    <p class="escanea">Escaneá con la cámara</p>
+
+    <div class="datos">__DATOS__</div>
+  </div>
+
+  <div class="pie-a5">
+    <p>Dirección de Formación Profesional</p>
+    <p>Dirección Provincial de Educación Técnico Profesional</p>
+  </div>
+</div>
+</body>
+</html>
