@@ -73,7 +73,7 @@
           '<h2 class="card__titulo">' + esc(p.titulo) + '</h2>' +
           '<p class="card__bajada">' + esc(p.bajada) + '</p>' +
           '<div class="card__pie">' +
-            '<span class="card__autor">' + esc(p.estudiante) + '</span>' +
+            '<span class="card__autor">' + esc(p.nombre || p.estudiante) + '</span>' +
             '<span class="card__ver">Ver <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>' +
           '</div>' +
         '</div>';
@@ -99,7 +99,7 @@
   /* ---- visor ---- */
   function abrir(p) {
     vTitulo.textContent = p.titulo;
-    vRubro.textContent = p.rubro + ' · ' + p.estudiante;
+    vRubro.textContent = p.rubro + ' · ' + (p.nombre || p.estudiante);
     vAbrir.href = 'proyectos/' + p.slug + '.pdf';
     frame.src = 'proyectos/' + p.slug + '.pdf';
     visor.hidden = false;
