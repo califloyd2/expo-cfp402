@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<title>Cartel del curso · CFP N.º 402</title>
+<style>
+@font-face{
+  font-family:'Montserrat';
+  src:url('../fonts/montserrat-var.woff2') format('woff2');
+  font-weight:100 900;font-style:normal;font-display:block;
+}
+:root{
+  --magenta:#c4007a;
+  --teal:#0e9aa7;
+  --deg:linear-gradient(100deg,#c4007a 0%,#b7028e 28%,#2f7fb5 68%,#08a4b0 100%);
+  --tinta:#221c2b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:210mm 297mm;margin:0}
+html,body{width:210mm;height:297mm}
+body{
+  font-family:'Montserrat',system-ui,sans-serif;
+  background:#fff;color:var(--tinta);
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;
+}
+.hoja{width:210mm;height:297mm;display:flex;flex-direction:column;overflow:hidden}
+
+/* ---------- banda superior ---------- */
+.banda-top{
+  background:var(--deg);color:#fff;
+  height:93mm;flex-shrink:0;
+  display:flex;align-items:center;gap:6.5mm;
+  padding:0 13mm;
+}
+.sello{
+  width:42mm;height:auto;flex-shrink:0;
+  filter:drop-shadow(0 3mm 5mm rgba(55,0,38,.38));
+}
+.cab{display:flex;flex-direction:column;gap:2.2mm;min-width:0}
+.org{
+  font-size:2.95mm;font-weight:700;letter-spacing:.13em;
+  text-transform:uppercase;opacity:.95;line-height:1.4;
+}
+h1{
+  font-size:8.6mm;line-height:1.03;font-weight:800;
+  letter-spacing:-.028em;
+}
+h1 span{font-weight:700;opacity:.92}
+.baja{
+  margin-top:1.5mm;font-size:3.5mm;font-weight:600;
+  letter-spacing:.03em;opacity:.95;
+}
+.baja b{font-weight:800}
+
+/* ---------- cuerpo ---------- */
+main{
+  flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:7mm 16mm 3mm;text-align:center;
+}
+.tarjeta{
+  border:1.1mm solid var(--magenta);border-radius:7mm;
+  padding:5.5mm;display:inline-flex;
+}
+.tarjeta img{width:110mm;height:110mm;display:block}
+h2{
+  margin-top:8mm;font-size:5.2mm;font-weight:800;letter-spacing:-.012em;
+}
+.texto{
+  margin-top:3mm;font-size:3.4mm;line-height:1.55;color:#4a4453;
+  max-width:148mm;
+}
+.url{
+  margin-top:5mm;font-size:3.8mm;font-weight:800;
+  color:var(--magenta);letter-spacing:.005em;
+}
+
+/* ---------- banda inferior ---------- */
+.banda-pie{
+  background:var(--deg);color:#fff;
+  height:25mm;flex-shrink:0;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 13mm;gap:8mm;
+}
+.banda-pie p{
+  font-size:2.75mm;font-weight:600;letter-spacing:.11em;
+  text-transform:uppercase;line-height:1.7;opacity:.96;
+}
+.banda-pie img{height:13mm;width:auto;flex-shrink:0}
+</style>
+</head>
+<body>
+<div class="hoja">
+
+  <header class="banda-top">
+    <img class="sello" src="../logo-cfp402-720.webp" alt="Escudo del CFP N.º 402">
+    <div class="cab">
+      <p class="org">Centro de Formación Profesional N.º 402 · Luján</p>
+      <h1>Operador de Herramientas<br><span>de Marketing y Venta Digital</span></h1>
+      <p class="baja"><b>27 encuentros</b> · Gratuito · Certificado oficial</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="tarjeta">
+      <img src="qr-curso.png" alt="Código QR del curso">
+    </div>
+    <h2>Escaneá el código con la cámara de tu celular</h2>
+    <p class="texto">Todo lo que se enseña en el curso y los 12 proyectos finales de la cursada:
+      redes sociales, Google, Meta Ads y Google Ads, con tu propio emprendimiento como caso real.</p>
+    <p class="url">califloyd2.github.io/expo-cfp402</p>
+  </main>
+
+  <footer class="banda-pie">
+    <p>Dirección de Formación Profesional<br>CFP N.º 402 · Luján</p>
+    <img src="../logos/ba-blanco.svg" alt="Gobierno de la Provincia de Buenos Aires">
+  </footer>
+
+</div>
+</body>
+</html>

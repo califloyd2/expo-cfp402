@@ -5,17 +5,18 @@
 - Logo del CFP al centro sobre una placa blanca (corrección de errores H).
 - Salidas: qr-galeria.svg (vector), qr-galeria.png (2000 px) y qr-galeria.pdf (A6).
 
-Uso:  python3 qr/hacer-qr-galeria.py
+Uso:  python3 qr/hacer-qr-galeria.py [url] [nombre]
 """
 import base64
 import io
-import os
 import pathlib
+import sys
 
 import segno
 from PIL import Image, ImageDraw
 
-URL = "https://califloyd2.github.io/expo-cfp402/"
+URL = sys.argv[1] if len(sys.argv) > 1 else "https://califloyd2.github.io/expo-cfp402/"
+NOMBRE = sys.argv[2] if len(sys.argv) > 2 else "qr-galeria"
 AQUI = pathlib.Path(__file__).resolve().parent
 RAIZ = AQUI.parent
 LOGO = RAIZ / "logo-cfp402-720.webp"
@@ -135,13 +136,14 @@ def svg():
 
 
 def main():
-    (AQUI / "qr-galeria.svg").write_text(svg(), encoding="utf-8")
+    print("URL:", URL)
+    (AQUI / f"{NOMBRE}.svg").write_text(svg(), encoding="utf-8")
     img = render(48)
     lado = 2000
     img = img.resize((lado, lado), Image.LANCZOS)
-    img.convert("RGB").save(AQUI / "qr-galeria.png", optimize=True)
-    img.convert("RGB").save(AQUI / "qr-galeria.pdf", resolution=400)
-    print("qr-galeria.svg · qr-galeria.png · qr-galeria.pdf")
+    img.convert("RGB").save(AQUI / f"{NOMBRE}.png", optimize=True)
+    img.convert("RGB").save(AQUI / f"{NOMBRE}.pdf", resolution=400)
+    print(f"{NOMBRE}.svg · {NOMBRE}.png · {NOMBRE}.pdf")
 
 
 if __name__ == "__main__":
